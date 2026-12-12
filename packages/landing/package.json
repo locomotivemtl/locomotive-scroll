@@ -30,7 +30,7 @@
         "postcss-custom-media": "^12.0.3",
         "postcss-import": "^17.0.1",
         "postcss-nesting": "^14.0.3",
-        "purgecss": "^5.0.0",
+        "purgecss": "^9.1.0",
         "twig": "^3.0.0"
     }
 }
